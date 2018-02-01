@@ -84,7 +84,7 @@ The following screenshot contains contributions chart
 The following screenshot contains UML class diagram for Bank ATM
 
 
-
+![](https://github.com/sirisha1206/CS5551_7-2_labassignments/blob/master/Documentation/ATM.png)
 
 
 
