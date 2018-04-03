@@ -20,6 +20,9 @@ Professor:Yug Yung Lee
 The main purpose of this assignment is to create a MEAN stack application and perform CRUD operation.
 
 In this application we have created a login ,register and home page.
+## MongoDB:
+
+To use the mongoDB we nedd to create the mlab acoount and create a database in it and use the mongodb://<dbuser>:<dbpassword>@ds121955.mlab.com:21955/sirishasunkara for our application.
 
 ## Register Page:
 
