@@ -62,7 +62,7 @@ The following screenshot shows the node modules used for the application.
 
 ## CRUD Operations:
 
-CREATE:
+### CREATE:
 
  For create operation we need to enter the drug name in the input text field and click on 'Get the side effects of the drugs' button.To get the side effects of the drugs we have used the openFDA API and parsed the json from this api and sent it to the database with '/sideeffects' URL and stores it in sideeffects collection.
 The following screenshots shows the ui after inserting the data.
@@ -81,7 +81,7 @@ Node JS code for create operation:
 
 ![](https://github.com/sirisha1206/CS5551_7-2_labassignments/blob/master/Lab5/Documentation/nodecreate.PNG)
 
-READ:
+### READ:
 
 To perform read operation we need to click on 'List of drugs and side effects' button.It sends the get request through '/drugseffectslist' URL and gets the data from mongodb from sideeffects collection.It displays the recieved data in the form of table with option to update and delete the row.
 
@@ -97,7 +97,7 @@ Node JS code for read operation:
 
 ![](https://github.com/sirisha1206/CS5551_7-2_labassignments/blob/master/Lab5/Documentation/noderead.PNG)
 
-UPDATE:
+### UPDATE:
 
 When the user clicks on the edit button ,a modal is displayed in which we need to enter the modified values and send the data to the mongoDB through '/updateData' URL.
 
@@ -125,7 +125,8 @@ Node JS code for update operation:
 
 ![](https://github.com/sirisha1206/CS5551_7-2_labassignments/blob/master/Lab5/Documentation/nodeupdate.PNG)
 
-DELETE:
+### DELETE:
+
 Clicking on the delete button in the table it deletes that particular row.The request is sent through the '/deleteData' URL.
 
 The following screenshot shows the ui after user clicks on delete button.
