@@ -24,6 +24,8 @@ In this application we have created a login ,register and home page.
 
 To use the mongoDB we nedd to create the mlab acoount and create a database in it and use the mongodb://<dbuser>:<dbpassword>@ds121955.mlab.com:21955/sirishasunkara for our application.
 
+![](https://github.com/sirisha1206/CS5551_7-2_labassignments/blob/master/Lab5/Documentation/mlab.PNG)
+
 ## Register Page:
 
 In the register page user needs to enter the username and password and click on register.Then the user details are saved into the mongoDB.
