@@ -61,6 +61,7 @@ DELETE:
 Clicking on the delete button in the table it deletes that particular row.The request is sent through the '/deleteData' URL.
 
 
+To start the server we used nodemon node module which restarts the server automatically if there are any changes in the node js server file.
 
 
 
